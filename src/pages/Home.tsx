@@ -31,7 +31,7 @@ const Home: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
-              Welcome back, {user?.name}!
+              Welcome back, {user?.name}!!!
             </h1>
             <p className="text-xl md:text-2xl text-blue-100 mb-8">
               Ready to share your thoughts with the world?

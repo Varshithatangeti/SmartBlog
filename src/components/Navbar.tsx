@@ -21,7 +21,7 @@ const Navbar: React.FC = () => {
     "absolute right-0 mt-2 w-48 bg-gray-900 text-white rounded-lg shadow-lg border border-gray-700 py-2 z-50";
 
   return (
-    <nav className="bg-gray-900 shadow-lg border-b border-gray-700">
+    <nav className="sticky top-0 z-50 backdrop-blur-md bg-gray-900/70 shadow-lg border-b border-gray-700">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <Link to="/" className="flex items-center space-x-2 text-white">
